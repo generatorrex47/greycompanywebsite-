@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grey Company — Product</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="shop.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div class="grain"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html#top">
+      <canvas id="logo-canvas" width="56" height="56" aria-hidden="true"></canvas>
+      <span class="nav__word">
+        <span class="nav__word-main">THE GREY COMPANY</span>
+        <span class="nav__word-sub">DESIGN & TECH</span>
+      </span>
+    </a>
+    <nav class="nav__links">
+      <a href="ai-automation.html">AI AUTOMATION</a>
+      <a href="accessories.html">ACCESSORIES</a>
+      <a href="webdev.html">WEB / APP DEVELOPMENT</a>
+      <a href="automotive.html">AUTOMOTIVE</a>
+      <a href="aerospace.html">AEROSPACE</a>
+      <a href="ai-automation.html#consult">CONSULTING</a>
+    </nav>
+    <button class="nav__cart" id="cart-trigger" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="20" r="1.4" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.4" fill="currentColor" stroke="none"/></svg>
+      <span class="cart-badge" id="cart-badge"></span>
+    </button>
+    <button class="nav__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="product-detail">
+  <div class="product-detail__inner" id="product-root">
+    <p style="color:var(--grey-400)">Loading product…</p>
+  </div>
+</section>
+
+<div class="cart-scrim" id="cart-scrim"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-drawer__head">
+    <h3>Your cart</h3>
+    <button id="cart-close" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="cart-drawer__body" id="cart-drawer-body"></div>
+  <div class="cart-drawer__footer" id="cart-drawer-footer"></div>
+</aside>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__word">THE GREY COMPANY</span>
+      <span class="footer__tag">Tech &amp; Design</span>
+    </div>
+    <div class="footer__links">
+      <a href="index.html#capabilities">consulting</a>
+      <a href="index.html#network">portfolio</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <span class="footer__copy">© 2026 The Grey Company. All coverage, no noise.</span>
+  </div>
+</footer>
+
+<script type="module" src="product.js"></script>
+  <script type="module" src="logo.js"></script>
+</body>
+</html>

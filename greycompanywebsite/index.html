@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grey Company — Design & tech</title>
+<meta name="description" content="The Grey Company builds and operates the orbital and ground infrastructure that keeps continents connected.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- Grain / vignette overlay -->
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#top">
+      <canvas id="logo-canvas" width="56" height="56" aria-hidden="true"></canvas>
+      <span class="nav__word">
+        <span class="nav__word-main">THE GREY COMPANY</span>
+        <span class="nav__word-sub">DESIGN & TECH</span>
+      </span>
+    </a>
+    <nav class="nav__links">
+      <a href="ai-automation.html">AI AUTOMATION</a>
+      <a href="accessories.html">ACCESSORIES</a>
+      <a href="webdev.html">WEB / APP DEVELOPMENT</a>
+      <a href="automotive.html">AUTOMOTIVE</a>
+      <a href="aerospace.html">AEROSPACE</a>
+      <a href="ai-automation.html#consult">CONSULTING</a>
+      <a href="#contact" class="nav__cta">Request Briefing</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <video class="hero__video" autoplay muted loop playsinline>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <canvas id="scene-canvas"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <!-- telemetry HUD -->
+  <div class="hud" aria-hidden="true">
+    <div class="hud__row hud__row--tl">
+      <span>SEC 04-A</span><span>THE SHOP WHERE ANYTHING IS EVERYTHING</span>
+    </div>
+    <div class="hud__row hud__row--tr">
+      <span id="hud-clock">00:00:00Z</span><span>WHEN WISE THERE IS ONLY GLORY</span>
+    </div>
+    <div class="hud__row hud__row--bl">
+      <span>38.9072° N · 77.0369° W</span>
+    </div>
+    <div class="hud__row hud__row--br">
+      <span>GREY-01 · STABLE LINK</span>
+    </div>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow"></p>
+    <h1 class="hero__title">
+      <span class="hero__title-line hero__title-line--sm">WELCOME TO</span>
+      <span class="hero__title-line hero__title-line--big">THE GREY COMPANY.</span>
+    </h1>
+    <p class="hero__sub">
+      The Grey company embodies an art form and virtue that allow us to create the best digital systems and physical products on the planet
+    </p>
+    <div class="hero__actions">
+      <a href="#contact" class="btn btn--primary">Request a Briefing</a>
+      <a href="#capabilities" class="btn btn--ghost">See the Network ↓</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="capabilities" id="capabilities">
+  <div class="section-head">
+    <p class="eyebrow">grey company</p>
+    <h2>Who we are</h2>
+  </div>
+
+  <div class="cap-grid">
+    <article class="cap-card">
+      <div class="cap-card__index">GC—01</div>
+      <h3>Embracing the future of capitalism</h3>
+      <p>All production at the grey company is fully produced in the USA with human touch and soul that is ameliorated by AI and automation. We embrace the future of capitalism with a focus on quality, efficiency, and sustainability.
+      
+         </p>
+      <ul class="cap-card__specs">
+        <li><span>reach</span><span>Full hemisphere</span></li>
+      </ul>
+    </article>
+
+    <article class="cap-card">
+      <div class="cap-card__index">GC—02</div>
+      <h3>What drives us</h3>
+      <p>At we are extremely obssesed with provide the best quality products in the world that are all produced in the United States of America to be sold globally </p>
+      <ul class="cap-card__specs">
+        <li><span>Integrity</span><span>Signed at every hop</span></li>
+      </ul>
+    </article>
+
+    <article class="cap-card">
+      <div class="cap-card__index">GC—03</div>
+      <h3>How we do it</h3>
+      <p>We posses our own labs for digital products and 3d printers for physical products speciallize in everything from web design to house appliances and even automotive body kits we are a design company, we design with no limit</p>
+      <ul class="cap-card__specs">
+        <li><span>Design life</span><span>2+ years in this line of business</span></li>
+        
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ NETWORK / STATS ============ -->
+<section class="network" id="network">
+  <div class="network__inner">
+    <div class="network__text">
+      <p class="eyebrow">Status, plainly stated</p>
+      <h2>We don't just make things, we create a higher quality of life</h2>
+      <p class="network__body">
+        most people overlook craftsmanship and focus on marketing, for us it's the inverse, we focus on the quality of our products and let the marketing speak for itself, we are a design company that designs with no limit
+      </p>
+    </div>
+    <div class="network__stats" id="status">
+      <div class="stat">
+        <span class="stat__num" data-count="99.98">0</span><span class="stat__unit">%</span>
+        <span class="stat__label">projects delivered on time<time datetime=""></time></span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="100000+">0</span>
+        <span class="stat__label">  +lines of code</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="4">0</span>
+        <span class="stat__label">APPS</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="24">0</span><span class="stat__unit">/7</span>
+        <span class="stat__label">Reachability</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta" id="contact">
+  <div class="cta__inner">
+    <p class="eyebrow">products that stick with you</p>
+    <h2>Build something that lasts</h2>
+    <p class="cta__body">Tell us the footprint you need. We'll tell you what it takes to hold it.</p>
+    <form class="cta__form" id="briefing-form">
+      <input type="text" placeholder="Name" required aria-label="Name">
+      <input type="email" placeholder="Work email" required aria-label="Work email">
+      <input type="text" placeholder="Organization" aria-label="Organization">
+      <button type="submit" class="btn btn--primary">Request a Briefing</button>
+    </form>
+    <p class="cta__note" id="form-note" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__word">THE GREY COMPANY</span>
+      <span class="footer__tag">Tech &amp; Design</span>
+    </div>
+    <div class="footer__links">
+      <a href="#capabilities">consulting</a>
+      <a href="#network">portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <span class="footer__copy">© 2026 The Grey Company. All coverage, no noise.</span>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grey Company — AI Automation</title>
+<meta name="description" content="AI automation builds and consulting from The Grey Company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="shop.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div class="grain"></div>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="index.html#top">
+      <canvas id="logo-canvas" width="56" height="56" aria-hidden="true"></canvas>
+      <span class="nav__word">
+        <span class="nav__word-main">THE GREY COMPANY</span>
+        <span class="nav__word-sub">DESIGN & TECH</span>
+      </span>
+    </a>
+    <nav class="nav__links">
+      <a href="ai-automation.html" class="is-active">AI AUTOMATION</a>
+      <a href="accessories.html">ACCESSORIES</a>
+      <a href="webdev.html">WEB / APP DEVELOPMENT</a>
+      <a href="automotive.html">AUTOMOTIVE</a>
+      <a href="aerospace.html">AEROSPACE</a>
+      <a href="#consult">CONSULTING</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top" style="min-height:56vh;">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__content" style="margin-top:70px;">
+    <p class="eyebrow">the grey company · ai automation</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line hero__title-line--sm">SYSTEMS THAT RUN THEMSELVES</span>
+      <span class="hero__title-line hero__title-line--big">AI AUTOMATION.</span>
+    </h1>
+    <p class="hero__sub">Automation pipelines and AI-driven tooling, built to fit the way your team already works.</p>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="section-head" style="max-width:1200px;margin:0 auto 50px;text-align:center;">
+    <p class="eyebrow" style="justify-content:center;display:flex;">Pricing</p>
+    <h2 style="max-width:none;">Straightforward tiers</h2>
+  </div>
+  <div class="pricing-grid" id="pricing-grid"></div>
+</section>
+
+<section class="consult" id="consult">
+  <div class="consult__inner">
+    <p class="eyebrow" style="justify-content:center;display:flex;">Talk it through first</p>
+    <h2>Book a consult</h2>
+    <p>Pick the format that fits, tell us a bit about the work, and we'll follow up to schedule it.</p>
+    <div class="consult-options" id="consult-options">
+      <div class="consult-option" data-option="discovery">30-min discovery call</div>
+      <div class="consult-option" data-option="deepdive">Technical deep dive</div>
+      <div class="consult-option" data-option="proposal">Custom proposal</div>
+    </div>
+    <form class="cta__form" id="consult-form">
+      <input type="text" placeholder="Name" required aria-label="Name">
+      <input type="email" placeholder="Work email" required aria-label="Work email">
+      <input type="text" placeholder="What are you automating?" aria-label="What are you automating?">
+      <button type="submit" class="btn btn--primary">Request a consult</button>
+    </form>
+    <p class="cta__note" id="consult-note" aria-live="polite"></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__word">THE GREY COMPANY</span>
+      <span class="footer__tag">AI Automation</span>
+    </div>
+    <div class="footer__links">
+      <a href="index.html#capabilities">consulting</a>
+      <a href="index.html#network">portfolio</a>
+      <a href="#consult">Contact</a>
+    </div>
+    <span class="footer__copy">© 2026 The Grey Company. All coverage, no noise.</span>
+  </div>
+</footer>
+
+<script type="module" src="ai-automation.js"></script>
+  <script type="module" src="logo.js"></script>
+</body>
+</html>
